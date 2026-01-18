@@ -1,4 +1,4 @@
-# 👋 Hi, I’m **Rangga Kiat** (@UngiiiKiat)
+# 👋 Hi, I’m **Rangga Irwanto Putra Kiat** or you can call me **Ungi**
 
 🎯 **Aspiring Data Analyst & Data Scientist** with strong foundations in **Machine Learning, Data Analysis, and Data Engineering fundamentals**.
 I enjoy turning **raw data into actionable insights** and building **end-to-end data solutions**—from data collection and processing to modeling and visualization.
