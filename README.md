@@ -1,27 +1,27 @@
-# 👋 Hi, I’m **Rangga Irwanto Putra Kiat** *(Ungi)*
+# Hi, I’m **Rangga Irwanto Putra Kiat** *(Ungi)*
 
-🎯 **Aspiring Data Analyst & Data Scientist** with strong foundations in **Machine Learning, Data Analysis, and Data Engineering fundamentals**.
+**Aspiring Data Analyst & Data Scientist** with strong foundations in **Machine Learning, Data Analysis, and Data Engineering fundamentals**.
 I enjoy turning **raw data into actionable insights** and building **end-to-end data solutions**—from data collection and processing to modeling and visualization.
 
 ---
 
-## 🔍 What I Do Best
+## What I Do Best
 
-* 📊 **Data Analysis & Insights**
+* **Data Analysis & Insights**
   Analyze structured datasets to uncover patterns, trends, and business insights using Python & SQL.
 
-* 🤖 **Machine Learning & Predictive Modeling**
+* **Machine Learning & Predictive Modeling**
   Build, evaluate, and deploy ML models for classification, prediction, and customer behavior analysis.
 
-* 🏗️ **Data Engineering Fundamentals**
+* **Data Engineering Fundamentals**
   Understand ETL/ELT pipelines, data preprocessing, and how data flows from source to analytics-ready formats.
 
-* 📈 **Data Visualization & Storytelling**
+* **Data Visualization & Storytelling**
   Communicate findings clearly using dashboards and visual analytics to support decision-making.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 **Languages**
 
@@ -46,7 +46,7 @@ I enjoy turning **raw data into actionable insights** and building **end-to-end 
 
 ---
 
-## 📂 What You’ll Find in My Repositories
+## What You’ll Find in My Repositories
 
 * ✅ End-to-end **Data Analyst projects** (EDA → Insight → Visualization)
 * ✅ **Machine Learning pipelines** (data prep, modeling, evaluation, inference)
@@ -55,11 +55,11 @@ I enjoy turning **raw data into actionable insights** and building **end-to-end 
 
 ---
 
-## 🤝 Open to Opportunities
+## Open to Opportunities
 
-* 💼 **Data Analyst / Junior Data Scientist roles**
-* 🌍 Remote & on-site opportunities
-* 🤝 Open-source & data-driven collaborations
+* **Data Analyst / Junior Data Scientist roles**
+* Remote & on-site opportunities
+* Open-source & data-driven collaborations
 
 📫 **Reach me at:**
 
