@@ -61,7 +61,7 @@ I enjoy turning **raw data into actionable insights** and building **end-to-end 
 * Remote & on-site opportunities
 * Open-source & data-driven collaborations
 
-📫 **Reach me at:**
+**Reach me at:**
 
 * Email: **[ranggakiat26@gmail.com](mailto:ranggakiat26@gmail.com)**
 * LinkedIn: [Rangga Irwanto Putra Kiat](https://www.linkedin.com/in/rangga-kiat)
